@@ -1,0 +1,39 @@
+{
+    "id": "1",
+    "code": "VD130M", 
+    "channelCode": ["ccos", "smcs", "myvnpt"],
+    "serviceCode": "12VD130M",
+    "description": "Tham chiếu mã gói VD130M 12 tháng trên kênh bán",
+    "quantity": 12,
+    "quantityLegacy": "360",
+    "quantityUOM": "day",  // day | week | month
+    "quantityPrice": {     // Money
+        "value": 1560000,
+        "unit": "VND"
+    },
+    "dispatchId": "1174",
+    "paymentType": [
+        {
+            "paymentMethod": "MainBalance",
+            "action": "register,earlyRenewal,quantityUp",
+            "@type": "PaymentTypeItem"
+        },
+        {
+            "paymentMethod": "QRCode",
+            "action": "register,earlyRenewal,quantityUp",
+            "@type": "PaymentTypeItem"
+        },
+        {
+            "paymentMethod": "Online",
+            "action": "register,earlyRenewal,quantityUp",
+            "@type": "PaymentTypeItem"
+        }
+    ],
+    "commissionRate": "25", // Tỷ lệ hoa hồng
+    // Những trường dành riêng cho kênh SMCS 1543
+    "commissionGroup": "4",  // Nhóm hoa hồng
+    "inviteRegister": "Sieu khuyen mai goi 12VD130M: Mien phi goi noi mang VNP <=10 phut (1500 phut), 50 phut goi ngoai mang, 1.5GB Data/ngay va data truy cap Youtube/Tiktok/Meta chi voi 1.560.000d/360 ngay.", // Bản tin mời mua gói
+    "inviteRenewal": "(TB) Goi cuoc QK sap het han. VNP moi QK GIA HAN 12VD130M: Mien phi goi noi mang VNP <=10 phut (1500 phut), 50 phut ngoai mang, 1.5GB/ngay va data truy cap Youtube/Tiktok/Meta. Gia 1.560.000d/360 ngay.", // MT mời gia hạn
+    "@type": "ProductChannelMap",
+    "@baseType": "ProductChannelMap"
+}
