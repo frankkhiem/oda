@@ -27,6 +27,7 @@
         "Thuê bao trả trước/trả sau hòa mạng mới đăng ký gói trong vòng 30 ngày kể từ ngày hòa mạng",
         "Thuê bao trả trước đang hoạt động 2 chiều đăng ký gói theo điều kiện tiêu dùng"
     ],
+    "allowedAction": ["register","earlyRenewal","quantityUp"],
     "cycleLength": {
         "value": 30,
         "unit": "day"
