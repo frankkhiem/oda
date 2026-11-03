@@ -1,0 +1,88 @@
+{
+    "id": "01a19bb9-e02a-796d-ace3-fdbb550189eb",
+    "eventTime": "2026-11-02T10:06:52.458578397Z",
+    "eventType": "EPCProductCatalogUpdatedEvent",
+    "event": {
+        "ProductOffering": {
+            "id": "01a19b4d-80bb-7ac2-9fc8-aed2db463c15",
+            "href": "/TMFC001/TMF620/v5/productOffering",
+            "name": "Gói VITA125",
+            "code": "VITA125",
+            "description": "",
+            "version": "",
+            "lifecycleStatus": "Active",
+            "validFor": {},
+            "lastUpdate": "2026-11-02T17:06:51.988+07:00",
+            "catalogId": "oda",
+            "channel": [
+                {
+                    "id": "019a724b-df54-7770-9664-aa7e06d55913",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "CCOS",
+                    "code": "ccos",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019c455e-52b0-7395-8aa1-b82c642f0ab3",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "App DigiShop",
+                    "code": "app_digishop",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019a724b-df88-7afa-a7ec-4b9e8bda5d97",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "SMCS",
+                    "code": "smcs",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019a724b-e058-70df-a8d7-7eac25cd6577",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "App Employee",
+                    "code": "app_employee",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019a724b-e089-7929-8523-d47ccb3875bf",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "SMS",
+                    "code": "sms",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019a724b-e11e-7e2e-af74-8f001eaf69c1",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "App MyVNPT",
+                    "code": "myvnpt",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019a724b-e0ee-7f87-b088-f81ad7052eb8",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "CCBS",
+                    "code": "ccbs",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                },
+                {
+                    "id": "019c455d-f13e-7969-9c40-4fb333e7de82",
+                    "href": "/TMFX001/TMF815/v1/channel",
+                    "name": "Digishop web",
+                    "code": "digishop_web",
+                    "@type": "ChannelRef",
+                    "@referredType": "Channel"
+                }
+            ],
+            "@type": "ProductOffering",
+            "@baseType": "ProductOffering"
+        }
+    },
+    "@baseType": "Event"
+}
