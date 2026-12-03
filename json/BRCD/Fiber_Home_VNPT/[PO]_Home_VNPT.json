@@ -1,8 +1,8 @@
 {
     "id": "01a1cdc1-e49b-7d50-84f3-445747fc2d9a",
     "href": "/TMFC001/TMF620/v5/productOffering",
-    "name": "Gói Home VNPT bán lẻ",
-    "code": "Home VNPT",             // Mã gói bán lẻ
+    "name": "Gói Fiber Home VNPT bán lẻ",
+    "code": "Fiber Home VNPT",             // Mã gói bán lẻ
     "description": "brcd",
     "version": "1",
     "lifecycleStatus": "Active",     // Trạng thái gói
@@ -16,8 +16,8 @@
     "productSpecification": {        // Thông tin đặc tả sản phẩm của gói Home VNPT
         "id": "01a1cdb7-2bc1-7db3-82a4-b948a9897ab0",
         "href": "/TMFC001/TMF620/v5/productSpecification",
-        "name": "Đặc tả sản phẩm Home VNPT",
-        "code": "Home VNPT",
+        "name": "Đặc tả sản phẩm Fiber Home VNPT",
+        "code": "Fiber Home VNPT",
         "@type": "ProductSpecificationRef",
         "@baseType": "ProductSpecification",
         "@schemaLocation": "https://mycsp.com:8080/tmf-api/schema/Product/ProductSpecification.schema.json",
