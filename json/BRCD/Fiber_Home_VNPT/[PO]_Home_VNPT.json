@@ -145,7 +145,7 @@
             "@referredType": "ProductOfferingPrice"
         },
         {
-            "id": "01a239d3-12db-713d-8997-83b1f8ed4f61",
+            "id": "01a239d3-12db-713d-8997-83b1f8ed4f61",     // Giá tương ứng với dịch vụ bảo mật FS
             "href": "/TMFC001/TMF620/v5/productOfferingPrice",
             "name": "Giá Home VNPT FS",
             "code": "Home VNPT FS",
