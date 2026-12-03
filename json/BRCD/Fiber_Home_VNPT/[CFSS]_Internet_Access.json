@@ -1,0 +1,98 @@
+// CFSS này sẽ mapping cấu hình với Ưu đãi Truy cập mạng Internet Fiber trong Proposal
+// Mục đích của CFSS này là để cấu hình gói cước theo đúng chuẩn ODA, chuẩn bị sẵn cho giai đoạn sau ODA thực hiện CPQ và Prov trên gói BRCĐ
+// Giai đoạn này CFSS này không có ý nghĩa đồng bộ về OneBSS
+{
+    "id": "01a1cd9e-e7b1-77a1-b81a-c4fc27bf1fca",
+    "href": "/TMFC006/TMF633/v5/serviceSpecification",
+    "name": "Dịch vụ truy cập mạng Internet Fiber",
+    "code": "internet_fiber_access",
+    "description": "Đặc tả dịch vụ truy cập mạng Internet Fiber",
+    "version": "1",
+    "lifecycleStatus": "Active",
+    "validFor": {},
+    "lastUpdate": "2026-11-13T15:53:48.944+07:00",
+    "specCharacteristic": [
+        {
+            "id": "01a1cd7b-9ab9-7109-94de-87d1fbac080a",
+            "name": "Account Name",
+            "code": "accountName",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "configurable": true,
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019cac47-b551-7f81-bd93-db9bc94f9a1d",
+            "name": "Chu kỳ cơ sở",
+            "code": "cycleLength",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "configurable": true,
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019cac47-b4d5-70a9-ac1d-1f3a0e2ccc42",
+            "name": "Chu kỳ",
+            "code": "quantity",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "extensible": true,
+            "configurable": true,
+            "selectable": true,                     // cho phép end_user chọn giá trị chu kỳ
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019ffe4d-9358-7edb-87d5-485e0eee7fc6",
+            "name": "Số lượng IP tĩnh",
+            "code": "staticIpQuantity",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "configurable": true,                   // staticIpQuantity configurable = true ở CFSS, lên PS (Proposal) sẽ được người thiết kế sản phẩm chọn giá trị và chuyển về configurable = false
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a023be-d63e-7bfa-a449-264edcda0277",
+            "name": "Phiên bản IP",
+            "code": "ipVersion",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "configurable": true,                    // ipVersion tương tự như staticIpQuantity khi khai báo trên Proposal
+            "selectable": false,
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a03323-6c0e-7502-9c25-24f52c639f89",
+            "name": "Tốc độ",
+            "code": "speedFiber",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "configurable": true,                    // speedFiber tương tự như staticIpQuantity khi khai báo trên Proposal
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019ff9ea-d79a-77da-81c3-9c06dc9a4d06",
+            "name": "Công nghệ",
+            "code": "accessTechnology",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "configurable": true,                    // accessTechnology tương tự như staticIpQuantity khi khai báo trên Proposal
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        }
+    ],
+    "featureSpecification": [],
+    "serviceSpecRelationship": [
+        // Danh sách các RFSS ở đây, giai đoạn này chưa quan tâm tới
+    ],
+    "shortDescription": "",
+    "@type": "CustomerFacingServiceSpecification",
+    "@baseType": "ServiceSpecification",
+    "@schemaLocation": "",
+    "@referredType": "ServiceSpecification"
+}
