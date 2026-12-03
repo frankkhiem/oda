@@ -1,0 +1,18 @@
+[
+    {
+        "id": 22320,
+        "code": "IT360-1628848",
+        "name": "Gói cước BRCĐ dành cho đối tượng người VNPT",
+        "description": "Gói cước BRCĐ dành cho đối tượng người VNPT", // optional
+        "status": "Active"  // optional
+    },
+    {
+        "id": 93429,
+        "code": "Home VNPT_FS",
+        "name": "Home VNPT_FS",
+        "description": "21/09/2026 BSS-147724", // optional
+        "status": "Active"  // optional
+    }
+]
+
+domain/danhmuc_epc_bss/:kieu_danhmuc
