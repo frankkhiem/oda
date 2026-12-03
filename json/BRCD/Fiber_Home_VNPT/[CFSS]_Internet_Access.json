@@ -40,7 +40,7 @@
             "characteristicValueSpecification": [],
             "extensible": true,
             "configurable": true,
-            "selectable": true,                     // cho phép end_user chọn giá trị chu kỳ
+            "selectable": true,                     // cho phép end_user chọn giá trị chu kỳ ở CPQ
             "@type": "CharacteristicSpecification",
             "@baseType": "CharacteristicSpecification"
         },

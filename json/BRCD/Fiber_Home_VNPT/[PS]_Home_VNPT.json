@@ -1,0 +1,159 @@
+{
+    "id": "01a1cdb7-2bc1-7db3-82a4-b948a9897ab0",
+    "href": "/TMFC001/TMF620/v5/productSpecification",
+    "name": "Đặc tả sản phẩm Home VNPT",
+    "code": "Home VNPT",
+    "description": "brcd",
+    "version": "1",
+    "lifecycleStatus": "Active",
+    "validFor": {},
+    "lastUpdate": "2026-11-13T16:05:31.845+07:00",
+    "isBundle": false,
+    "productSpecCharacteristic": [
+        {
+            "id": "019cac47-b551-7f81-bd93-db9bc94f9a1d",
+            "name": "Chu kỳ cơ sở",
+            "code": "cycleLength",
+            "valueType": "Number",
+            "characteristicValueSpecification": [
+                {
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": 1,
+                    "unitOfMeasure": "month",
+                    "valueType": "Number",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": false,   // Xác định giá trị ở tầng PS (sinh ra từ Proposa), configurable = false, value và unitOfMeasure có giá trị
+            "value": 1,
+            "unitOfMeasure": "month",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019cac47-b4d5-70a9-ac1d-1f3a0e2ccc42",
+            "name": "Chu kỳ",
+            "code": "quantity",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "extensible": true,
+            "configurable": true,
+            "selectable": true,                      // cho phép end_user chọn giá trị chu kỳ ở CPQ
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a1cd7b-9ab9-7109-94de-87d1fbac080a",
+            "name": "Account Name",
+            "code": "accountName",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "configurable": true,                    // accountName sẽ được điền giá trị vào Product khi thi công lắp đặt
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019ffe4d-9358-7edb-87d5-485e0eee7fc6",
+            "name": "Số lượng IP tĩnh",
+            "code": "staticIpQuantity",
+            "valueType": "Number",
+            "characteristicValueSpecification": [
+                {
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": 0,
+                    "valueType": "Number",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": false,                    // Xác định giá trị ở tầng PS (sinh ra từ Proposal)
+            "value": 0,                               // Vói gói Home VNPT, URD sản phẩm đưa ra là Không khai báo IP tĩnh cho gói cước trên nên value = 0
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a023be-d63e-7bfa-a449-264edcda0277",
+            "name": "Phiên bản IP",
+            "code": "ipVersion",
+            "valueType": "String",
+            "characteristicValueSpecification": [
+                {
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Dual Stack",
+                    "unitOfMeasure": "",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": false,                    // ipVersion tương tự như staticIpQuantity theo đầu bài sản phẩm
+            "value": "Dual Stack",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a03323-6c0e-7502-9c25-24f52c639f89",
+            "name": "Tốc độ",
+            "code": "speedFiber",
+            "valueType": "Number",
+            "characteristicValueSpecification": [
+                {
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": 300,
+                    "unitOfMeasure": "mbps",
+                    "valueType": "Number",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": false,
+            "value": 300,                     // Đầu bài sản phẩm đưa ra gói Home VNPT có tốc độ 300 Mbps, nên giá trị cố định ở PS là 300 mbps
+            "unitOfMeasure": "mbps",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019ff9ea-d79a-77da-81c3-9c06dc9a4d06",
+            "name": "Công nghệ",
+            "code": "accessTechnology",
+            "valueType": "String",
+            "characteristicValueSpecification": [
+                {
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "XGSPON",
+                    "unitOfMeasure": "",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "changeable": false,
+            "value": "XGSPON",                     // Công nghệ cố định là XGSPON theo đầu bài sản phẩm
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        }
+    ],
+    "serviceSpecification": [
+        // Tham chiếu đến CFSS Dịch vụ truy cập mạng Fiber, tự động sinh từ Proposal
+        {
+            "id": "01a1cd9e-e7b1-77a1-b81a-c4fc27bf1fca",
+            "href": "/TMFC006/TMF633/v5/serviceSpecification",
+            "name": "Dịch vụ truy cập mạng Fiber",
+            "code": "cfs_access_fiber",
+            "@type": "ServiceSpecificationRef",
+            "@schemaLocation": "https://mycsp.com:8080/tmf-api/schema/Service/ServiceSpecificationRef.schema.json",
+            "@referredType": "CustomerFacingServiceSpecification"
+        }
+    ],
+    "productType": 0,     // 0: Gói chính, 1: Gói thành viên, 2: Gói addon
+    "extendable": "1",    // 0: Không gia hạn tự động, 1: Gia hạn tự động
+    "@type": "ProductSpecification",
+    "@baseType": "ProductSpecification",
+    "@schemaLocation": ""
+}
