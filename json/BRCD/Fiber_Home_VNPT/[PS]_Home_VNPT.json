@@ -166,6 +166,8 @@
                 }
             ],
             "configurable": true,
+            "selectable": true,                      // cho phép end_user chọn giá trị chu kỳ ở CPQ
+            "extensible": false,
             "@type": "CharacteristicSpecification",
             "@baseType": "CharacteristicSpecification"
         }

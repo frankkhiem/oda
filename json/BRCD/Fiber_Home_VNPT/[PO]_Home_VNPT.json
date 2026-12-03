@@ -1,0 +1,346 @@
+{
+    "id": "01a1cdc1-e49b-7d50-84f3-445747fc2d9a",
+    "href": "/TMFC001/TMF620/v5/productOffering",
+    "name": "Gói Home VNPT bán lẻ",
+    "code": "Home VNPT",             // Mã gói bán lẻ
+    "description": "brcd",
+    "version": "1",
+    "lifecycleStatus": "Active",     // Trạng thái gói
+    "validFor": {                    // Thời gian hiệu lực của gói như mô tả trong URD
+        "startDateTime": "2026-09-01T00:00:00.000+07:00",
+        "endDateTime": "2026-12-31T00:00:00.000+07:00"
+    },
+    "lastUpdate": "2026-11-13T16:06:10.171+07:00",
+    "isBundle": false,  
+    "isSellable": true,              // Thể hiện gói này KH của thể mua trực tiếp, không cần nằm trong gói combo nào khác
+    "productSpecification": {        // Thông tin đặc tả sản phẩm của gói Home VNPT
+        "id": "01a1cdb7-2bc1-7db3-82a4-b948a9897ab0",
+        "href": "/TMFC001/TMF620/v5/productSpecification",
+        "name": "Đặc tả sản phẩm Home VNPT",
+        "code": "Home VNPT",
+        "@type": "ProductSpecificationRef",
+        "@baseType": "ProductSpecification",
+        "@schemaLocation": "https://mycsp.com:8080/tmf-api/schema/Product/ProductSpecification.schema.json",
+        "@referredType": "ProductSpecification"
+    },
+    "channel": [],   // Phần kênh bán bổ sung sau
+    "place": [],     // URD ghi phạm vi áp dụng toàn quốc nên place của POffer để trống, tức là bán ở mọi nơi
+    "productOfferingCharacteristic": [
+        {
+            "id": "019cac47-b4d5-70a9-ac1d-1f3a0e2ccc42",
+            "name": "Chu kỳ",
+            "code": "quantity",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "extensible": true,
+            "configurable": true,
+            "selectable": true,                      // cho phép end_user chọn giá trị chu kỳ ở CPQ
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a1cd7b-9ab9-7109-94de-87d1fbac080a",
+            "name": "Account Name",
+            "code": "accountName",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "configurable": true,                    // accountName sẽ được điền giá trị vào Product khi thi công lắp đặt
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+            "name": "Dịch vụ bảo mật",
+            "code": "securityService",               // end_user chọn dịch vụ bảo mật ở CPQ, lấy ra giá tương ứng
+            "valueType": "PickList",
+            "characteristicValueSpecification": [
+                {
+                    "name": "GreenNet",
+                    "code": "GreenNet",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "GreenNet",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Family Safe",
+                    "code": "FamilySafe",
+                    "validFor": {},
+                    "isDefault": false,
+                    "value": "FamilySafe",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": true,
+            "selectable": true,
+            "value": "GreenNet",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "019ff906-d792-73f9-b986-67d3040f5096",
+            "name": "Trang bị",
+            "code": "TRANG_BI",                          // end_user chọn cách trang bị thiết bị ở CPQ, lấy ra giá tương ứng
+            "valueType": "PickList",
+            "characteristicValueSpecification": [
+                {
+                    "name": "KH mượn thiết bị",
+                    "code": "KH mượn thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "KH mượn thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Mua thiết bị",
+                    "code": "Mua thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Mua thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Thuê thiết bị",
+                    "code": "Thuê thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Thuê thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Khách hàng tự trang bị",
+                    "code": "Khách hàng tự trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Khách hàng tự trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": true,
+            "selectable": true,
+            "value": "KH mượn thiết bị",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        }
+    ],
+    "productOfferingPrice": [
+        {
+            "id": "01a239cc-07b2-76e5-8bd5-3e4a3bf17fca",     // Giá tương ứng với dịch vụ bảo mật GR
+            "href": "/TMFC001/TMF620/v5/productOfferingPrice",
+            "name": "Giá Home VNPT GR",
+            "code": "Home VNPT GR",
+            "@type": "ProductOfferingPriceRef",
+            "@referredType": "ProductOfferingPrice"
+        },
+        {
+            "id": "01a239d3-12db-713d-8997-83b1f8ed4f61",
+            "href": "/TMFC001/TMF620/v5/productOfferingPrice",
+            "name": "Giá Home VNPT FS",
+            "code": "Home VNPT FS",
+            "@type": "ProductOfferingPriceRef",
+            "@referredType": "ProductOfferingPrice"
+        }
+    ],
+    "prodSpecCharValueUse": [
+        {
+            "id": "019cac47-b4d5-70a9-ac1d-1f3a0e2ccc42",
+            "name": "Chu kỳ",
+            "code": "quantity",
+            "description": "",
+            "validFor": {},
+            "isUnique": false,
+            "regex": "",
+            "valueType": "Number",
+            "characteristicValueSpecification": [],
+            "extensible": true,
+            "configurable": true,
+            "changeable": false,
+            "layout": {
+                "title": "Chu kỳ",
+                "dataType": "Number",
+                "ctlType": "SELECT_LIST",
+                "extraInfo": [
+                    {
+                        "label": "1 Tháng",
+                        "unitOfMeasure": "",
+                        "value": 1
+                    },
+                    {
+                        "label": "3 Tháng",
+                        "unitOfMeasure": "",
+                        "value": 3
+                    },
+                    {
+                        "label": "6 Tháng",
+                        "unitOfMeasure": "",
+                        "value": 6
+                    }
+                ],
+                "validateRules": []
+            },
+            "selectable": true,
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        },
+        {
+            "id": "01a1cd7b-9ab9-7109-94de-87d1fbac080a",
+            "name": "Account Name",
+            "code": "accountName",
+            "description": "brcd",
+            "validFor": {},
+            "isUnique": false,
+            "regex": "",
+            "valueType": "String",
+            "characteristicValueSpecification": [],
+            "extensible": false,
+            "configurable": true,
+            "changeable": false,
+            "layout": {
+                "title": "Account Name",
+                "dataType": "String",
+                "ctlType": "TEXTBOX",
+                "unitCtlType": "",
+                "validateRules": []
+            },
+            "selectable": false,
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        },
+        {
+            "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+            "name": "Dịch vụ bảo mật",
+            "code": "securityService",
+            "description": "",
+            "validFor": {},
+            "isUnique": false,
+            "regex": "",
+            "valueType": "PickList",
+            "characteristicValueSpecification": [
+                {
+                    "name": "GreenNet",
+                    "code": "GreenNet",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "GreenNet",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Family Safe",
+                    "code": "FamilySafe",
+                    "validFor": {},
+                    "isDefault": false,
+                    "value": "FamilySafe",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "extensible": false,
+            "configurable": true,
+            "changeable": false,
+            "value": "GreenNet",
+            "layout": {
+                "title": "Dịch vụ bảo mật",
+                "dataType": "Object",
+                "ctlType": "COMBOBOX",
+                "unitCtlType": "",
+                "validateRules": []
+            },
+            "selectable": true,
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        },
+        {
+            "id": "019ff906-d792-73f9-b986-67d3040f5096",
+            "name": "Trang bị",
+            "code": "TRANG_BI",
+            "description": "",
+            "validFor": {},
+            "isUnique": false,
+            "regex": "",
+            "valueType": "PickList",
+            "characteristicValueSpecification": [
+                {
+                    "name": "KH mượn thiết bị",
+                    "code": "KH mượn thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "KH mượn thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Mua thiết bị",
+                    "code": "Mua thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Mua thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Thuê thiết bị",
+                    "code": "Thuê thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Thuê thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Khách hàng tự trang bị",
+                    "code": "Khách hàng tự trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Khách hàng tự trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "extensible": false,
+            "configurable": true,
+            "changeable": false,
+            "value": "KH mượn thiết bị",
+            "layout": {
+                "title": "Trang bị",
+                "dataType": "Object",
+                "ctlType": "COMBOBOX",
+                "unitCtlType": "",
+                "validateRules": []
+            },
+            "selectable": true,
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        }
+    ],
+    "allowedAction": [
+        {
+            "description": "1,1,1",
+            "action": "register,renewal,deregister",    // Các action được phép thực hiện: Đăng ký, Gia hạn, Hủy
+            "@type": "GeneralAllowedProductAction",
+            "@baseType": "GeneralAllowedProductAction"
+        }
+    ],
+    "productLine": "BCD0A1VNTVNT002_58",     // Dòng sản phẩm, tương ứng với loaihinh_tb_id trong các bản ghi của OneBSS
+    "productFamily": "BRCD",                 // Họ sản phẩm, tương ứng với dichvu_vt_id trong các bản ghi của OneBSS
+    "@type": "ProductOffering",
+    "@baseType": "ProductOffering"
+}
