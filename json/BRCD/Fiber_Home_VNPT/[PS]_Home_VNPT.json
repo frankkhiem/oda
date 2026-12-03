@@ -133,8 +133,39 @@
                     "@baseType": "CharacteristicValueSpecification"
                 }
             ],
-            "changeable": false,
+            "configurable": false,
             "value": "XGSPON",                     // Công nghệ cố định là XGSPON theo đầu bài sản phẩm
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        // Do gói Home VNPT có 2 lựa chọn dịch vụ bảo mật đi kèm, GreenNet và FamilySafe
+        // end_user có thể lựa chọn một trong hai dịch vụ bảo mật đi kèm nên configurable được đặt là true
+        // Nếu đúng chuẩn ODA; ODA thực hiện CPQ và prov thì dịch vụ bảo mật này cần đưa thành các POffer riêng biệt để end_user có thể lựa chọn
+        // Tuy nhiên trong trường hợp để động bộ về OneBSS, các tocdo trên One đã gắn sẵn với option GR hay FS rồi, mức cước cũng gắn liền với các tocdo tương ứng
+        // Nên Dịch vụ bảo mật được đưa vào PS như một characteristic có thể lựa chọn được, không gắn các POffer riêng biệt nữa
+        // end_user vẫn có thể lựa chọn giữa GreenNet và FamilySafe thông qua characteristic này, và vẫn thể hiện được mức giá khác nhau giữa GR và FS
+        {
+            "id": "019ff9ea-d79a-77da-81c3-9c06dc9a4d07",
+            "name": "Dịch vụ bảo mật",
+            "code": "securityService",
+            "valueType": "String",
+            "characteristicValueSpecification": [
+                {
+                    "isDefault": true,
+                    "value": "GreenNet",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "isDefault": false,
+                    "value": "FamilySafe",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "configurable": true,
             "@type": "CharacteristicSpecification",
             "@baseType": "CharacteristicSpecification"
         }
