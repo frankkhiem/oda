@@ -1,0 +1,210 @@
+// Bản ghi POP này tương ứng với các muccuoc_tb gắn với tocdo_id 93429 Home VNPT_FS
+// Tương tự như [POP]_Home_VNPT_GR.json nhưng áp dụng cho Home VNPT_FS
+{
+    "id": "01a239d3-12db-713d-8997-83b1f8ed4f61",
+    "href": "/TMFC001/TMF620/v5/productOfferingPrice",
+    "name": "Giá Fiber Home VNPT FS",
+    "code": "Fiber Home VNPT FS",
+    "description": "",
+    "version": "1",
+    "lifecycleStatus": "Active",
+    "validFor": {
+        "startDateTime": "2026-09-01T00:00:00.000+07:00",     // muccuoc_tb.tungay trong OneBSS
+        "endDateTime": "2026-12-31T00:00:00.000+07:00"       // muccuoc_tb.denngay trong OneBSS
+    },
+    "prodSpecCharValueUse": [
+        {
+            "id": "019ff906-d792-73f9-b986-67d3040f5096",
+            "name": "Trang bị",
+            "code": "TRANG_BI",
+            "characteristicValueSpecification": [
+                // Danh sách các trang bị của muccuoc nằm trong này
+                {
+                    "name": "KH mượn thiết bị",
+                    "code": "KH mượn thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "KH mượn thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Mua thiết bị của Viễn thông",
+                    "code": "Mua thiết bị của Viễn thông",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Mua thiết bị của Viễn thông",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Mua thiết bị",
+                    "code": "Mua thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Mua thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Thuê thiết bị",
+                    "code": "Thuê thiết bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Thuê thiết bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Khách hàng tự trang bị",
+                    "code": "Khách hàng tự trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Khách hàng tự trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Viễn thông trang bị",
+                    "code": "Viễn thông trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Viễn thông trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "TT Kinh Doanh trang bị",
+                    "code": "TT Kinh Doanh trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "TT Kinh Doanh trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Không sử dụng STB",
+                    "code": "Không sử dụng STB",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Không sử dụng STB",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "VT trang bị - TSD vật tư",
+                    "code": "VT trang bị - TSD vật tư",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "VT trang bị - TSD vật tư",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                },
+                {
+                    "name": "Đối tác trang bị",
+                    "code": "Đối tác trang bị",
+                    "validFor": {},
+                    "isDefault": true,
+                    "value": "Đối tác trang bị",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        },
+        {
+            "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+            "name": "Dịch vụ bảo mật",
+            "code": "securityService",
+            "characteristicValueSpecification": [
+                {
+                    "name": "Family Safe",
+                    "code": "FamilySafe",
+                    "validFor": {},
+                    "isDefault": false,
+                    "value": "FamilySafe",
+                    "valueType": "String",
+                    "@type": "CharacteristicValueSpecification",
+                    "@baseType": "CharacteristicValueSpecification"
+                }
+            ],
+            "value": "FamilySafe",   // Giá này áp dụng cho lựa chọn của KH chọn Dịch vụ bảo mật = FamilySafe
+            "@type": "ProductSpecificationCharacteristicValueUse",
+            "@baseType": "ProductSpecificationCharacteristicValueUse"
+        }
+    ],
+    "priceType": "onetime",
+    "tax": [
+        {
+            "taxAmount": {
+                "unit": "VND",
+                "value": 10909.0
+            },
+            "taxRate": 10.0,     // muccuoc_tb.tyle_vat trong OneBSS
+            "taxCategory": "VAT",
+            "@type": "TaxItem"
+        }
+    ],
+    "price": {
+        "unit": "VND",
+        "value": 120000.0       // muccuoc_tb.cuoc_tg trong OneBSS nhưng trừ đi phần giá Vat
+    },
+    "place": [
+        // Danh sách các khu vực áp dụng mức giá này
+        // Đối với trường hợp của Home VNPT, danh sách này chứa khu vực toàn tỉnh của tất cả các phân vùng
+        // Khi đồng bộ bộ one, mỗi item trong place sẽ tạo thành bản ghi muccuoc_tb trên phân vùng tương ứng
+        {
+            "id": "019c0296-af43-7e88-9a7a-f727df8667fa",
+            "href": "/TMFC014/TMF674/v5/geographicSite",
+            "name": "Toàn tỉnh",
+            "code": "TTLCU",
+            "@type": "PlaceRef",
+            "@baseType": "GeographicSite",
+            "@referredType": "Area"
+        },
+        {
+            "id": "019c0250-09aa-7c69-9277-a5a859433b44",
+            "href": "/TMFC014/TMF674/v5/geographicSite",
+            "name": "Toàn Tỉnh",
+            "code": "0",
+            "@type": "PlaceRef",
+            "@baseType": "GeographicSite",
+            "@referredType": "Area"
+        },
+        {
+            "id": "019be47d-b061-7d20-b904-ac6155ef7e3a",
+            "href": "/TMFC014/TMF674/v5/geographicSite",
+            "name": "VNPT Hà Nội",
+            "code": "VNPT_HNI",
+            "@type": "PlaceRef",
+            "@baseType": "GeographicSite",
+            "@referredType": "Area"
+        }
+    ],
+    "marketSegment": [
+        // Đối tượng áp dụng mức giá, tương ứng bảng mctb_dt trong OneBSS
+        {
+            "id": "019f87c3-af4e-7ccb-b2d8-8bf43f075911",
+            "href": "/TMFX001/TMF815/v1/marketSegment",
+            "name": "KHCN người VNPT",
+            "code": "CN009",
+            "@type": "MarketSegmentRef",
+            "@baseType": "MarketSegment",
+            "@referredType": "SubscriberSegment"
+        }
+    ],
+    "@type": "ProductOfferingPrice",
+    "@baseType": "ProductOfferingPrice",
+    "@schemaLocation": ""
+}
