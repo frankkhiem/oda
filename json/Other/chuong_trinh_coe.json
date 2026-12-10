@@ -1,0 +1,24 @@
+{
+    "srcCode": "U1500",
+    "quantity": [12],
+    "destCode": "U1500S",
+    "description": "Chương trình COE mời gói U1500S với các thuê bao có gói U1500",
+    "smsConfig": [
+        {
+            "event": "invitePlan",
+            "value": "VinaPhone tang so ${msisdn} cua ban dac quyen mua goi U1500S, chu ky 12 thang SIEU UU DAI Chi (1.200.000d/360 ngay), voi moi 30 ngay ban co ngay (500GB het dung luong dung truy cap). Dang ky soan tin DK U1500S gui 888. CSKH 18001091 (0đ)",
+            "notificationTime": ["N-7", "N-3", "N-1"]
+        },
+        {
+            "event": "inviteTopup",
+            "value": "VinaPhone tang so ${msisdn} cua ban dac quyen mua goi U1500S, chu ky 12 thang SIEU UU DAI Chi (1.200.000d/360 ngay), voi moi 30 ngay ban co ngay (500GB het dung luong dung truy cap). Quy khach vui long nap tien tai https://digishop.vnpt.vn/nap-tien dang ky goi soan tin DK U1500S gui 888. CSKH 18001091 (0đ).",
+            "notificationTime": ["N-7", "N-3", "N-1"]
+        }
+    ],
+    "mainBalanceThreshold": 1200000,
+    "lifecycleStatus": "Active",
+    "validFor": {
+        "stateDatetime": "2026-06-01T00:00:00Z",
+        "endDatetime": "2026-12-31T23:59:59Z"
+    }
+}
