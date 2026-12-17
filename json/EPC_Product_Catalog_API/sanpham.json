@@ -18,6 +18,11 @@
             "unit": "VND"
         }
     ],
+    "shortInterest": {
+        "data": "7 GB / 1 Ngày",
+        "voiceFreeOnnet": "1500 Phút",
+        "freeIP": "Liên Quân Mobile, FC Online, FreeFire"
+    },
     "interest": {
         "dataVolume_XinY_stop_refillDaily": "Miễn phí 7 GB / 1 Ngày hết dung lượng dừng truy cập",
         "freeIP_Z": "Miễn phí Data truy cập các kênh Liên Quân Mobile, FC Online, FreeFire",
