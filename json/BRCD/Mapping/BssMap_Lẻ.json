@@ -8,8 +8,8 @@
         "optionalPropName": [],
         "optionalPropValue": [],
         "description": "Tham chiếu gói cước Fiber Home VNPT sang bản ghi tocdo_adsl của OneBSS",
-        "mapType": "fiberRetail",
-        "@type": "BssMap",
+        "mapType": "fiber",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -21,8 +21,8 @@
         "requiredPropValue": ["FamilySafe", 0],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "fiberRetail",
-        "@type": "BssMap",
+        "mapType": "fiber",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -34,8 +34,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "mytvRetail",
-        "@type": "BssMap",
+        "mapType": "mytv",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -47,8 +47,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "mytvRetail",
-        "@type": "BssMap",
+        "mapType": "mytv",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -60,8 +60,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "commonRetail",
-        "@type": "BssMap",
+        "mapType": "common",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -73,8 +73,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "commonRetail",
-        "@type": "BssMap",
+        "mapType": "common",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -86,8 +86,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "commonRetail",
-        "@type": "BssMap",
+        "mapType": "common",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     },
     {
@@ -99,8 +99,8 @@
         "requiredPropValue": [],
         "optionalPropName": [],
         "optionalPropValue": [],
-        "mapType": "commonRetail",
-        "@type": "BssMap",
+        "mapType": "common",
+        "@type": "BssMapRetail",
         "@baseType": "BssMap"
     }
 ]
