@@ -1,0 +1,518 @@
+[
+    {
+        "id": "019feaf9-168c-746c-9a3f-81981c6d9bf7",
+        "href": "/TMFX001/TMF662/v4/entitySpecification",
+        "name": "Đặc tả mapping Gói đa dịch vụ",
+        "code": "common",
+        "description": "Đặc tả mapping Gói Đa dịch vụ",
+        "lifecycleStatus": "Active",
+        "version": "",
+        "validFor": {},
+        "lastUpdate": "2026-12-11T10:31:21.630+07:00",
+        "specCharacteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+                "name": "Dịch vụ bảo mật",
+                "code": "securityService",
+                "valueType": "PickList",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Dịch vụ bảo mật",
+                    "dataType": "Object",
+                    "ctlType": "COMBOBOX",
+                    "unitCtlType": "",
+                    "validateRules": [
+                        "REQUIRED"
+                    ]
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Công văn",
+                "code": "congvanId",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Công văn",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Mã ghép",
+                "code": "maghep",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Mã ghép",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Ghi chú",
+                "code": "ghichu",
+                "valueType": "String",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Ghi chú",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Tháng HL",
+                "code": "thanghuong",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Tháng HL",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Tháng Hủy",
+                "code": "thanghuy",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Tháng Hủy",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước tròn tháng",
+                "code": "cuoctronthang",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước tròn tháng",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Gói Neo ID",
+                "code": "goiNeoID",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Gói Neo ID",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            }
+        ],
+        "@type": "BssMapBundleSpecification",
+        "@baseType": "EntitySpecification"
+    },
+
+
+    
+    // Spec mapping gói thành phần
+    {
+        "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+        "href": "/TMFX001/TMF662/v4/entitySpecification",
+        "name": "Đặc tả mapping Gói thành phần",
+        "code": "common",
+        "description": "Đặc tả mapping Gói thành phần trong gói đa dịch vụ",
+        "lifecycleStatus": "Active",
+        "version": "",
+        "validFor": {},
+        "lastUpdate": "2026-12-11T10:31:21.630+07:00",
+        "specCharacteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG từ",
+                "code": "tg_tu",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG từ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG đến",
+                "code": "tg_den",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG đến",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Chủ nhóm",
+                "code": "chunhom",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Chủ nhóm",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Đồng bộ",
+                "code": "dongbo_dl",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Đồng bộ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm TB",
+                "code": "giamcuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm SD",
+                "code": "giamcuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước TB",
+                "code": "cuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước SD",
+                "code": "cuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            }
+        ],
+        "@type": "BssMapBundleDetailSpecification",
+        "@baseType": "EntitySpecification"
+    },
+    {
+        "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+        "href": "/TMFX001/TMF662/v4/entitySpecification",
+        "name": "Fiber",
+        "code": "BCD0A1VNTVNT002_58",
+        "description": "Đặc tả mapping Gói thành phần Fiber trong gói đa dịch vụ",
+        "lifecycleStatus": "Active",
+        "version": "",
+        "validFor": {},
+        "lastUpdate": "2026-12-11T10:31:21.630+07:00",
+        "specCharacteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+                "name": "Dịch vụ bảo mật",
+                "code": "securityService",
+                "valueType": "PickList",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Dịch vụ bảo mật",
+                    "dataType": "Object",
+                    "ctlType": "COMBOBOX",
+                    "unitCtlType": "",
+                    "validateRules": [
+                        "REQUIRED"
+                    ]
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG từ",
+                "code": "tg_tu",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG từ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG đến",
+                "code": "tg_den",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG đến",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Chủ nhóm",
+                "code": "chunhom",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Chủ nhóm",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Đồng bộ",
+                "code": "dongbo_dl",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Đồng bộ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm TB",
+                "code": "giamcuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm SD",
+                "code": "giamcuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước TB",
+                "code": "cuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước SD",
+                "code": "cuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            }
+        ],
+        "@type": "BssMapBundleDetailSpecification",
+        "@baseType": "EntitySpecification"
+    },
+    {
+        "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+        "href": "/TMFX001/TMF662/v4/entitySpecification",
+        "name": "MyTV",
+        "code": "MTV0A1VMAVMA004_61",
+        "description": "Đặc tả mapping Gói thành phần MyTV trong gói đa dịch vụ",
+        "lifecycleStatus": "Active",
+        "version": "",
+        "validFor": {},
+        "lastUpdate": "2026-12-11T10:31:21.630+07:00",
+        "specCharacteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG từ",
+                "code": "tg_tu",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG từ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "TG đến",
+                "code": "tg_den",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "TG đến",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Chủ nhóm",
+                "code": "chunhom",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Chủ nhóm",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Đồng bộ",
+                "code": "dongbo_dl",
+                "valueType": "Boolean",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Đồng bộ",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm TB",
+                "code": "giamcuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Giảm SD",
+                "code": "giamcuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Giảm SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước TB",
+                "code": "cuoc_tb",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước TB",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Cước SD",
+                "code": "cuoc_sd",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Cước SD",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            },
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6e1",
+                "name": "Gói VASC ID",
+                "code": "goi_vasc_id",
+                "valueType": "Number",
+                "characteristicValueSpecification": [],
+                "layout": {
+                    "title": "Gói VASC ID",
+                    "validateRules": []
+                },
+                "@type": "CharacteristicSpecification",
+                "@baseType": "CharacteristicSpecification"
+            }
+        ],
+        "@type": "BssMapBundleDetailSpecification",
+        "@baseType": "EntitySpecification"
+    }
+]

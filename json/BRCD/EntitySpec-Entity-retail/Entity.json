@@ -1,0 +1,232 @@
+[
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f41", // id tự sinh không quan trọng
+        "name": "Gói Fiber Home VNPT bán lẻ", // tên gói ODA
+        "code": "Fiber_Home_VNPT", // mã gói ODA
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf7",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Fiber",
+            "code": "BCD0A1VNTVNT002_58",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+                "name": "Dịch vụ bảo mật",
+                "code": "securityService",
+                "valueType": "String",
+                "value": "GreenNet",
+                "required": true,
+                "@type": "Characteristic",
+                "@baseType": "Characteristic"
+            }
+        ],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "93428",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f41",
+        "name": "Gói Fiber Home VNPT bán lẻ",
+        "code": "Fiber_Home_VNPT",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf7",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Fiber",
+            "code": "BCD0A1VNTVNT002_58",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [
+            {
+                "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+                "name": "Dịch vụ bảo mật",
+                "code": "securityService",
+                "valueType": "String",
+                "value": "FamilySafe",
+                "required": true,
+                "@type": "Characteristic",
+                "@baseType": "Characteristic"
+            }
+        ],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "93429",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f41",
+        "name": "Gói MyTV Flexi 1 bán lẻ",
+        "code": "MyTV_Flexi_1",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "56347",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f42",
+        "name": "Gói MyTV Flexi 2 bán lẻ",
+        "code": "MyTV_Flexi_2",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "56348",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f41",
+        "name": "Gói Mesh 6 MSTT bán lẻ",
+        "code": "Mesh_6_MSTT",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "93306",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f43",
+        "name": "Gói Indoor Camera 022022 bán lẻ",
+        "code": "Indoor_Camera_022022",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "21789",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f44",
+        "name": "Gói Home Cloud Camera 3 bán lẻ",
+        "code": "Home_Cloud_Camera_3",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "93265",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    },
+    {
+        "id": "01a278ae-4901-7390-8380-82395f2b0f45",
+        "name": "Gói Family Safe 1 bán lẻ",
+        "code": "Family_Safe_1",
+        "entitySpecification": {
+            "id": "019feaf9-168c-746c-9a3f-81981c6d9bf8",
+            "href": "/TMFX001/TMF662/v4/entitySpecification",
+            "name": "Đặc tả Gói lẻ",
+            "code": "common",
+            "@type": "EntitySpecificationRef",
+            "@referredType": "BssMapRetailSpecification",
+            "@baseType": "EntitySpecification"
+        },
+        "characteristic": [],
+        "externalIdentifier": [
+            {
+                "externalIdentifierType": "tocdo_adsl",
+                "id": "46486",
+                "owner": "OneBSS",
+                "@type": "ExternalIdentifier",
+                "@baseType": "ExternalIdentifier"
+            }
+        ],
+        "@type": "BssMapRetail",
+        "@baseType": "DynamicMap"
+    }
+]

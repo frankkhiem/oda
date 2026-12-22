@@ -1,0 +1,34 @@
+{
+    "id": "01a278ae-4901-7390-8380-82395f2b0f41",
+    "code": "Fiber_Home_VNPT",
+    "name": "Fiber Home VNPT",
+    "characteristics": [
+        {
+            "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+            "name": "Dịch vụ bảo mật",
+            "code": "securityService",
+            "value": "GreenNet",
+            "valueType": "PickList",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        },
+        {
+            "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
+            "name": "Số lượng IP tỉnh",
+            "code": "fixedIp",
+            "value": "0",
+            "valueType": "PickList",
+            "@type": "CharacteristicSpecification",
+            "@baseType": "CharacteristicSpecification"
+        }
+    ],
+    "externalId": [{
+        "externalIdentifierType": "tocdo_adsl",
+        "id": "93428",
+        "owner": "OneBSS",
+        "@type": "ExternalIdentifier",
+        "@baseType": "Entity"
+    }],
+    "@type": "DynamicMap",
+    "@baseType": "Entity"
+}

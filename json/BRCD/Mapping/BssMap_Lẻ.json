@@ -1,7 +1,7 @@
 [
     {
         "id": "01a278ae-4901-7390-8380-82395f2b0f41",
-        "code": "Fiber Home VNPT",
+        "code": "Fiber_Home_VNPT",
         "bssCode": "93428",
         "requiredPropName": ["securityService", "staticIpQuantity"],
         "requiredPropValue": ["GreenNet", 0],
@@ -14,8 +14,8 @@
     },
     {
         "id": "01a278ae-4901-7390-8380-82395f2b0f41",
-        "code": "Fiber Home VNPT",
-        "bssCode": "93428",
+        "code": "Fiber_Home_VNPT",
+        "bssCode": "93429",
         "description": "Tham chiếu gói cước Fiber Home VNPT sang bản ghi tocdo_adsl của OneBSS",
         "requiredPropName": ["securityService", "staticIpQuantity"],
         "requiredPropValue": ["FamilySafe", 0],
