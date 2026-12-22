@@ -1,9 +1,10 @@
 [
-    // Map gói đa dịch vụ Home VNPT 3_FS
+    // Map gói đa dịch vụ Home VNPT 3_GRN
     {
         "id": "01a278ae-4901-7390-8380-82395f2b0f41", // id tự sinh không quan trọng
-        "name": "Home VNPT 3", // tên gói ODA
-        "code": "Home_VNPT_3", // mã gói ODA
+        "name": "Home VNPT 3 - Green net", // tên addon GRN
+        "code": "HomeVNPT3_Green_net", // mã addon GRN
+        "description": "Home_VNPT_3",  // mã gói ODA
         "entitySpecification": {
             "id": "019feaf9-168c-746c-9a3f-81981c6d9bf7",
             "href": "/TMFX001/TMF662/v4/entitySpecification",
@@ -168,8 +169,9 @@
     // Map gói đa dịch vụ Home VNPT 3_FS
     {
         "id": "01a278ae-4901-7390-8380-82395f2b0f42",
-        "name": "Home VNPT 3",
-        "code": "Home_VNPT_3",
+        "name": "Home VNPT 3 - Family Safe 1",  // tên addon FS
+        "code": "HomeVNPT3_Family_Safe_1",      // mã addon FS
+        "description": "Home_VNPT_3",           // mã gói ODA
         "entitySpecification": {
             "id": "019feaf9-168c-746c-9a3f-81981c6d9bf7",
             "href": "/TMFX001/TMF662/v4/entitySpecification",
@@ -298,10 +300,10 @@
         "characteristic": [
             {
                 "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
-                "name": "Dịch vụ bảo mật",
+                "name": "Sô lượng IP",
                 "code": "securityService",
                 "valueType": "String",
-                "value": "GreenNet",
+                "value": 8,
                 "required": true,
                 "@type": "Characteristic",
                 "@baseType": "Characteristic"
