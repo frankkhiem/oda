@@ -300,10 +300,10 @@
         "characteristic": [
             {
                 "id": "01a239bb-c7ea-71e4-87b9-1aa07951e6ef",
-                "name": "Sô lượng IP",
+                "name": "Dịch vụ bảo mật",
                 "code": "securityService",
                 "valueType": "String",
-                "value": 8,
+                "value": "GreenNet",
                 "required": true,
                 "@type": "Characteristic",
                 "@baseType": "Characteristic"
